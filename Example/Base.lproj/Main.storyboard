@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="2u7-pD-MEG">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="uv2-C9-Fcn">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="2u7-pD-MEG" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="oJB-ai-q9C">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="3Fy-Il-AFj" kind="relationship" relationship="rootViewController" id="FRh-Yz-Z7D"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OqT-XN-bDP" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="130.53435114503816" y="-27.464788732394368"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="nVZ-Ip-aOD">
+            <objects>
+                <viewController id="3Fy-Il-AFj" customClass="ViewController" customModule="Example" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VJs-DF-iym">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="Cql-AB-mUv">
+                                <rect key="frame" x="16" y="226" width="361" height="400"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="303-rx-Ai8">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="53.333333333333336"/>
+                                        <color key="backgroundColor" name="DarkSiennaSingleColor"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Hotel"/>
+                                        <connections>
+                                            <action selector="openHotel:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="1iJ-8J-4su"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sgg-qR-z1v">
+                                        <rect key="frame" x="0.0" y="69.333333333333314" width="361" height="53.333333333333343"/>
+                                        <color key="backgroundColor" name="DebrahChartColor"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Flight"/>
+                                        <connections>
+                                            <action selector="openFlight:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="v1r-5E-959"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FVR-6N-Vjs">
+                                        <rect key="frame" x="0.0" y="138.66666666666669" width="361" height="53.333333333333343"/>
+                                        <color key="backgroundColor" name="GreenThemeForgroundColor"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Trips"/>
+                                        <connections>
+                                            <action selector="openTrips:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="hmE-Kv-aRD"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Raj-yZ-NrC">
+                                        <rect key="frame" x="0.0" y="208" width="361" height="53.333333333333314"/>
+                                        <color key="backgroundColor" name="DarkTextColor"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Flight Confirmation"/>
+                                        <connections>
+                                            <action selector="openFlightConfrimation:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="FNZ-Bi-3xq"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LBP-BA-dYB">
+                                        <rect key="frame" x="0.0" y="277.33333333333331" width="361" height="53.333333333333314"/>
+                                        <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Open Hotel Confirmation"/>
+                                        <connections>
+                                            <action selector="openHotelConfrimation:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="IZh-Dd-wAp"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YrV-t9-buy">
+                                        <rect key="frame" x="0.0" y="346.66666666666663" width="361" height="53.333333333333314"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="change language"/>
+                                        <connections>
+                                            <action selector="changeLanguageButtonAction:" destination="3Fy-Il-AFj" eventType="touchUpInside" id="dic-fS-vwa"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="400" id="Y0l-4G-21w"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="RPJ-9E-cYU"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Cql-AB-mUv" firstAttribute="centerY" secondItem="VJs-DF-iym" secondAttribute="centerY" id="2Ba-Xu-Kcw"/>
+                            <constraint firstItem="RPJ-9E-cYU" firstAttribute="trailing" secondItem="Cql-AB-mUv" secondAttribute="trailing" constant="16" id="Iyc-su-P54"/>
+                            <constraint firstItem="Cql-AB-mUv" firstAttribute="leading" secondItem="RPJ-9E-cYU" secondAttribute="leading" constant="16" id="TlE-cA-eaB"/>
+                            <constraint firstItem="Cql-AB-mUv" firstAttribute="centerX" secondItem="VJs-DF-iym" secondAttribute="centerX" id="etr-sp-kg7"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="7vm-He-fcY"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dIH-MS-dHr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="865" y="-27"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="DarkSiennaSingleColor">
+            <color red="0.48627450980392156" green="0.17647058823529413" blue="0.070588235294117646" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DarkTextColor">
+            <color red="0.094117647058823528" green="0.14117647058823529" blue="0.22352941176470589" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DebrahChartColor">
+            <color red="0.87058823529411766" green="0.46666666666666667" blue="0.0078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="GreenThemeForgroundColor">
+            <color red="0.10980392156862745" green="0.45098039215686275" blue="0.41568627450980394" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
